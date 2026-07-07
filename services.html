@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rahma - Services</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-[#111111] text-gray-200 antialiased overflow-x-hidden pt-24">
+
+    <!-- NAVBAR PUSAT -->
+    <nav class="absolute top-0 w-full z-50 py-6 px-8 md:px-16 flex justify-between items-center bg-transparent">
+        <div class="text-white font-bold text-xl tracking-widest uppercase">
+            PORTFOLIO VIEW
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-wider text-gray-300">
+            <a href="index.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Home</a>
+            <a href="about.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">About</a>
+            <!-- Link aktif pindah ke Services -->
+            <a href="services.html" class="text-white border-b-2 border-red-500 pb-1">Services</a>
+            <a href="portfolio.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Portfolio</a>
+            <a href="contact.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Contact</a>
+        </div>
+        <div class="hidden lg:block text-white cursor-pointer hover:text-red-500 transition">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </nav>
+
+    <!-- SERVICES SECTION -->
+    <section class="py-12 relative min-h-[80vh]">
+        <div class="max-w-7xl mx-auto px-8 md:px-16 relative z-10">
+            
+            <!-- Judul Halaman -->
+            <div class="text-center mb-16">
+                <h3 class="text-red-500 font-semibold tracking-widest uppercase mb-2">Apa Yang Bisa Saya Lakukan</h3>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Layanan & Keahlian</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-rose-400 mx-auto rounded"></div>
+            </div>
+
+            <!-- Grid Keahlian -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Keahlian 1 -->
+                <div class="bg-[#1f0606] p-8 rounded-2xl border border-[#4a1010] hover:border-red-500 hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-16 h-16 bg-red-900/30 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-600 transition duration-300">
+                        <i class="fa-solid fa-database text-2xl text-red-500 group-hover:text-white transition"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Sistem Informasi & Backend</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Pengembangan arsitektur logika aplikasi dan manajemen *database* relasional. Fokus pada efisiensi pendataan dan keamanan data menggunakan bahasa PHP.
+                    </p>
+                </div>
+
+                <!-- Keahlian 2 -->
+                <div class="bg-[#1f0606] p-8 rounded-2xl border border-[#4a1010] hover:border-red-500 hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-16 h-16 bg-red-900/30 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-600 transition duration-300">
+                        <i class="fa-solid fa-network-wired text-2xl text-red-500 group-hover:text-white transition"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Infrastruktur Jaringan</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Perancangan dan simulasi topologi jaringan menggunakan *software* industri seperti Cisco Packet Tracer, serta penyusunan modul instruksional teknis yang terstruktur.
+                    </p>
+                </div>
+
+                <!-- Keahlian 3 -->
+                <div class="bg-[#1f0606] p-8 rounded-2xl border border-[#4a1010] hover:border-red-500 hover:-translate-y-2 transition duration-300 group">
+                    <div class="w-16 h-16 bg-red-900/30 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-600 transition duration-300">
+                        <i class="fa-solid fa-globe text-2xl text-red-500 group-hover:text-white transition"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-white mb-3">Manajemen Konten Global</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Memiliki kecakapan berbahasa asing terapan untuk mengeksekusi strategi digital dan mengelola audiens skala internasional demi *engagement* yang optimal.
+                    </p>
+                </div>
+
+            </div>
+            
+        </div>
+    </section>
+
+</body>
+</html>

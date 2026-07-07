@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rahma - Beranda</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-[#111111] text-gray-200 antialiased overflow-x-hidden">
+
+    <!-- NAVBAR PUSAT -->
+    <nav class="absolute top-0 w-full z-50 py-6 px-8 md:px-16 flex justify-between items-center bg-transparent">
+        <div class="text-white font-bold text-xl tracking-widest uppercase">
+            PORTFOLIO VIEW
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-wider text-gray-300">
+            <!-- Link aktif diberi warna teks putih dan garis bawah merah -->
+            <a href="index.html" class="text-white border-b-2 border-red-500 pb-1">Home</a>
+            <a href="about.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">About</a>
+            <a href="services.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Services</a>
+            <a href="portfolio.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Portfolio</a>
+            <a href="contact.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Contact</a>
+        </div>
+        <div class="hidden lg:block text-white cursor-pointer hover:text-red-500 transition">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="relative min-h-screen flex items-center pt-20 lg:pt-0">
+        <div class="max-w-7xl mx-auto px-8 md:px-16 w-full grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10 h-full mt-10 lg:mt-0">
+            
+            <div class="flex flex-col justify-center space-y-6 pt-10 lg:pt-0">
+                <h2 class="text-3xl md:text-4xl text-white font-semibold">Hello, I'm Rahmah</h2>
+                <h1 class="text-5xl md:text-6xl font-bold text-red-600 pb-2">A Web Developer</h1>
+                <p class="text-gray-400 max-w-lg leading-relaxed text-sm md:text-base">
+                    Mahasiswa D3 Manajemen Informatika dan asisten pengajar. Saya berfokus pada pengembangan sistem informasi, pengelolaan arsitektur database, dan manajemen jaringan untuk menciptakan solusi digital yang efisien.
+                </p>
+                <div class="flex space-x-4 pt-2">
+                    <a href="#" class="w-10 h-10 rounded-full border border-red-600 flex items-center justify-center text-red-500 hover:bg-red-600 hover:text-white transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full border border-red-600 flex items-center justify-center text-red-500 hover:bg-red-600 hover:text-white transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <div class="flex justify-center lg:justify-end items-center h-full relative lg:pr-10">
+                <div class="absolute w-72 h-72 md:w-96 md:h-96 bg-red-600/10 rounded-full blur-3xl"></div>
+                <img src="assets/img/profil.png" alt="Foto Rahma" class="w-72 h-72 md:w-[450px] md:h-[450px] rounded-full object-cover border-4 border-[#2a0808] shadow-2xl shadow-red-900/50 relative z-10 hover:scale-105 transition duration-500">
+            </div>
+
+        </div>
+    </header>
+
+</body>
+</html>

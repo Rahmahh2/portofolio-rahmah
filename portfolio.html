@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Rahma - Karya</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Poppins', sans-serif; } </style>
+</head>
+<body class="bg-[#111111] text-gray-200 antialiased overflow-x-hidden pt-24">
+
+    <nav class="absolute top-0 w-full z-50 py-6 px-8 md:px-16 flex justify-between items-center bg-transparent">
+        <div class="text-white font-bold text-xl tracking-widest uppercase">
+            PORTFOLIO VIEW
+        </div>
+        <div class="hidden lg:flex space-x-8 text-xs font-bold uppercase tracking-wider text-gray-300">
+            <a href="index.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Home</a>
+            <a href="about.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">About</a>
+            <a href="services.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Services</a>
+            <a href="portfolio.html" class="text-white border-b-2 border-red-500 pb-1">Portfolio</a>
+            <a href="contact.html" class="border-b-2 border-transparent hover:border-red-500 hover:text-white transition pb-1">Contact</a>
+        </div>
+        <div class="hidden lg:block text-white cursor-pointer hover:text-red-500 transition">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+    </nav>
+
+    <section class="py-12 relative min-h-[80vh]">
+        <div class="max-w-7xl mx-auto px-8 md:px-16 relative z-10">
+            
+            <div class="text-center mb-16">
+                <h3 class="text-red-500 font-semibold tracking-widest uppercase mb-2">Bukti Kerja Nyata</h3>
+                <h2 class="text-4xl md:text-5xl font-bold text-white mb-4">Karya & Proyek Terkini</h2>
+                <div class="w-24 h-1 bg-gradient-to-r from-red-600 to-rose-400 mx-auto rounded"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                
+                <div class="bg-[#1f0606] rounded-2xl overflow-hidden border border-[#4a1010] hover:shadow-2xl hover:shadow-red-900/40 hover:-translate-y-2 transition duration-500 group">
+                    <div class="h-56 bg-[#2a0808] flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-building-flag text-7xl text-red-900/50 absolute group-hover:scale-125 transition duration-500"></i>
+                        <i class="fa-solid fa-building-flag text-5xl text-rose-300 relative z-10"></i>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-white mb-3">Sistem E-Reservasi Aset Daerah</h4>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                            Purwarupa aplikasi berbasis web untuk manajemen peminjaman fasilitas instansi. Menggunakan validasi waktu untuk mengoptimalkan pendataan dan secara otomatis mencegah bentrok jadwal peminjaman.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-[#4a1010] text-red-200 text-xs font-semibold rounded-full">PHP</span>
+                            <span class="px-3 py-1 bg-[#4a1010] text-red-200 text-xs font-semibold rounded-full">Laravel</span>
+                            <span class="px-3 py-1 bg-[#4a1010] text-red-200 text-xs font-semibold rounded-full">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#1f0606] rounded-2xl overflow-hidden border border-[#4a1010] hover:shadow-2xl hover:shadow-red-900/40 hover:-translate-y-2 transition duration-500 group">
+                    <div class="h-56 bg-[#2a0808] flex items-center justify-center relative overflow-hidden">
+                        <i class="fa-solid fa-chalkboard-user text-7xl text-red-900/50 absolute group-hover:scale-125 transition duration-500"></i>
+                        <i class="fa-solid fa-chalkboard-user text-5xl text-rose-300 relative z-10"></i>
+                    </div>
+                    <div class="p-8">
+                        <h4 class="text-2xl font-bold text-white mb-3">Modul Instruksional & Jaringan</h4>
+                        <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                            Penyusunan alur panduan teknis dan perancangan simulasi topologi jaringan. Digunakan sebagai materi ajar akademik vokasi untuk memudahkan pemahaman konfigurasi server.
+                        </p>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1 bg-[#4a1010] text-red-200 text-xs font-semibold rounded-full">Cisco Packet Tracer</span>
+                            <span class="px-3 py-1 bg-[#4a1010] text-red-200 text-xs font-semibold rounded-full">Technical Writing</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+        </div>
+    </section>
+
+</body>
+</html>
